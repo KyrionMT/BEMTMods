@@ -1,0 +1,30 @@
+name: Enviar um Mod
+description: Envie um Mod do BEMT para revisão da comunidade.
+title: "[Mod] "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Nome e versão do Mod
+    validations:
+      required: true
+  - type: input
+    id: package
+    attributes:
+      label: Link público para o ZIP
+      description: Exporte o Mod no editor do BEMT, publique o ZIP em uma Release do seu GitHub e cole o link aqui.
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: O que o Mod faz, em quais versões do BEMT funciona e como foi testado
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: Autoria e licenças
+      description: Informe quem criou o Mod e as licenças de recursos de terceiros. Retire senhas, tokens e arquivos pessoais do pacote.
+    validations:
+      required: true
