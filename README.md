@@ -2,18 +2,18 @@
 
 Catálogo comunitário de Mods para o BEMT.
 
-## Como enviar seu Mod
+## Enviar um Mod
 
-1. No editor de Mods do BEMT, preencha a página do projeto, indique as versões compatíveis e exporte o ZIP.
-2. Publique o ZIP em uma Release pública no seu próprio GitHub.
-3. Abra o formulário [Enviar um Mod](https://github.com/KyrionMT/BEMTMods/issues/new?template=mod-submission.yml) com o link, os requisitos e o que você testou.
+1. No editor do BEMT, preencha a página do Mod e escolha **Exportar → GitHub**.
+2. Hospede o ZIP exportado em uma Release pública no seu GitHub.
+3. Abra [Enviar um Mod](https://github.com/KyrionMT/BEMTMods/issues/new?template=mod-submission.yml) na conta do autor e informe o link e como você testou.
 
-Abra o formulário na conta do autor do Mod. Quando o projeto for aprovado e publicado, ele aparece na aba **Browse** do BEMT.
+## Publicar um Mod aprovado
 
-## Revisão e publicação
+Depois da revisão, crie uma Release pública e estável neste repositório e anexe **somente o ZIP exportado**. O BEMT lê a capa, a descrição, a galeria, as versões compatíveis e o histórico direto do arquivo e exibe o Mod na aba **Browse**.
 
-O mantenedor verifica a autoria e as licenças, valida o ZIP e testa o Mod em um perfil separado. Para publicar uma versão aprovada, crie uma Release pública e estável neste repositório com o ZIP de apresentação e o ZIP de instalação. Registre em `catalog.json` a Issue original, os IDs reais da Release e dos dois arquivos, os hashes SHA-256 e as versões compatíveis do BEMT. Cada versão pode ter seu próprio registro e a Issue original identifica o autor.
+Se houve uma Issue original, adicione ao texto da Release uma linha como `BEMT-Submission: #123` para vincular a autoria à conta que enviou o projeto.
 
-## Downloads
+Para compartilhar o Mod fora do GitHub, exporte o arquivo `.bemtmod` e use **Importar** na tela de Mods.
 
-Veja as [Releases](https://github.com/KyrionMT/BEMTMods/releases) ou use a aba **Browse** no BEMT.
+[Ver Releases](https://github.com/KyrionMT/BEMTMods/releases)
