@@ -11,8 +11,8 @@ body:
   - type: input
     id: package
     attributes:
-      label: Link público para o ZIP
-      description: Exporte o Mod no editor do BEMT, publique o ZIP em uma Release do seu GitHub e cole o link aqui.
+      label: Link público para o pacote
+      description: Use Exportar → GitHub no editor do BEMT e cole o link do único ZIP exportado. Ele contém o arquivo .bemtmod completo.
     validations:
       required: true
   - type: textarea
