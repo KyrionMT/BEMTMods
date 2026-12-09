@@ -1,19 +1,21 @@
 # BEMTMods
 
-Catálogo comunitário de Mods para o BEMT.
+Catálogo de Mods para o BEMT.
 
-## Enviar um Mod
+## Publicar um Mod
 
-1. No editor do BEMT, preencha a página do Mod e escolha **Exportar → GitHub**.
-2. Hospede o ZIP exportado em uma Release pública no seu GitHub.
-3. Abra [Enviar um Mod](https://github.com/KyrionMT/BEMTMods/issues/new?template=mod-submission.yml) na conta do autor e informe o link e como você testou.
+1. No editor do BEMT, escolha **Exportar → GitHub**.
+2. Crie uma [Release pública no BEMTMods](https://github.com/KyrionMT/BEMTMods/releases/new) e anexe somente o ZIP exportado. Deixe a opção de pré-lançamento desmarcada.
+3. Abra **Mods → Browse** no BEMT. O programa lê a página do Mod dentro do ZIP e mostra qual conta do GitHub anexou o arquivo.
 
-## Publicar um Mod aprovado
+Qualquer pessoa pode baixar um Mod publicado. Para criar uma Release neste repositório, a conta precisa ter permissão de publicação.
 
-Depois da revisão, crie uma Release pública e estável neste repositório e anexe **somente o ZIP exportado**. O BEMT lê a capa, a descrição, a galeria, as versões compatíveis e o histórico direto do arquivo e exibe o Mod na aba **Browse**.
+## Registrar uma revisão de código
 
-Se houve uma Issue original, adicione ao texto da Release uma linha como `BEMT-Submission: #123` para vincular a autoria à conta que enviou o projeto.
+1. Confira os arquivos e o código do ZIP exato publicado na Release.
+2. Na seção **Assets**, copie o SHA-256 que aparece ao lado do ZIP.
+3. No [`catalog.json`](catalog.json), adicione os 64 caracteres do código, sem `sha256:`, à lista `reviewedPackages` e salve a alteração.
 
-Para compartilhar o Mod fora do GitHub, exporte o arquivo `.bemtmod` e use **Importar** na tela de Mods.
+O BEMT exibe **Código revisado** apenas para o ZIP cujo código está na lista. Os demais aparecem como **Código não revisado** e continuam disponíveis para baixar. Quando o ZIP muda, ele precisa de uma nova revisão. Para retirar um selo, remova o código da lista.
 
-[Ver Releases](https://github.com/KyrionMT/BEMTMods/releases)
+O registro de revisão deve ser editado pelos mantenedores responsáveis por conferir os pacotes.
