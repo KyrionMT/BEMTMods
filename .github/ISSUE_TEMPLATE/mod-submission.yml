@@ -1,5 +1,5 @@
 name: Enviar um Mod
-description: Envie um Mod do BEMT para revisão da comunidade.
+description: Publique seu Mod no catálogo comunitário do BEMT.
 title: "[Mod] "
 body:
   - type: input
@@ -12,7 +12,14 @@ body:
     id: package
     attributes:
       label: Link público para o pacote
-      description: Use Exportar → GitHub no editor do BEMT e cole o link do único ZIP exportado. Ele contém o arquivo .bemtmod completo.
+      description: Use Exportar → GitHub no editor do BEMT e cole o link direto para o ZIP ou .bemtmod anexado a uma Release pública do GitHub.
+    validations:
+      required: true
+  - type: input
+    id: sha256
+    attributes:
+      label: SHA-256 do pacote
+      description: Cole o hash de 64 caracteres do arquivo publicado. No PowerShell, use Get-FileHash com o arquivo exportado.
     validations:
       required: true
   - type: textarea
