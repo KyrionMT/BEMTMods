@@ -1,0 +1,31 @@
+name: Count Mod downloads
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/mirror-public-packages.yml'
+      - 'scripts/mirror_public_packages.py'
+  schedule:
+    - cron: '23 */6 * * *'
+
+permissions:
+  contents: write
+  issues: read
+
+concurrency:
+  group: bemt-public-package-mirror
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mirror public packages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/mirror_public_packages.py
