@@ -6,7 +6,7 @@ body:
     id: package
     attributes:
       label: Pacote do Mod
-      description: Arraste para este campo somente o ZIP gerado em Exportar → GitHub (até 25 MB). Espere o envio terminar e clique em Create.
+      description: Arraste o ZIP gerado em Exportar → GitHub (até 25 MB). Para atualizar um Mod, edite a Issue original e acrescente o novo ZIP em outra linha, sem apagar os links anteriores.
       placeholder: Arraste o ZIP para cá.
     validations:
       required: true
